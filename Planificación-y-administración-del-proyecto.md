@@ -15,7 +15,7 @@
 
 ## Distribución de historias de usuario por criticalidad
 
-![TECflix](https://github.com/Calquito/TECflix/blob/master/criticalidad.png)
+![CE_vs_Zombies](https://github.com/Calquito/CE_vs_Zombies/blob/master/Criticalidad.png)
 
 ## Plan de iteraciones en forma de desarrollo incremental
 
