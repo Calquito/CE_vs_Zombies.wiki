@@ -19,7 +19,7 @@
 
 ## Plan de iteraciones en forma de desarrollo incremental
 
-![TECflix](https://github.com/Calquito/TECflix/blob/master/iteraciones.png)
+![CE_vs_Zombies](https://github.com/Calquito/CE_vs_Zombies/blob/master/iteraciones.png)
 ## Descomposición de cada user story en tareas
 
 -Crear un generador de estudiantes que envíe oleadas cada cierto tiempo
