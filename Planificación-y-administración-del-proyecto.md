@@ -39,4 +39,5 @@
 
 ## Asignación de tareas a cada miembro del equipo
 -Tareas 1,2,4,6 a Allan Calderón
+
 -Tareas 3,5,7 a Isaac
